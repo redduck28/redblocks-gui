@@ -1,4 +1,4 @@
-@import "../../css/colors.css";
+sed -i '1i @import "../../css/colors.css";' src/components/debug-modal/debug-modal.css
 
 .debug-modal-overlay {
     position: fixed;
