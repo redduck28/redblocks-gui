@@ -10,8 +10,8 @@
         <mask id="mask-2" fill="white">
             <use xlink:href="#path-1"></use>
         </mask>
-        <use id="Mask" fill="#575E75" xlink:href="#path-1"></use>
-        <g id="Blue/1_Blue" mask="url(#mask-2)" fill="#855CD6">
+        <use id="Mask" fill="#ff3030" xlink:href="#path-1"></use>
+        <g id="Blue/1_Blue" mask="url(#mask-2)" fill="#ff3030">
             <rect id="Primary-Blue" x="0" y="0" width="20" height="20"></rect>
         </g>
     </g>
