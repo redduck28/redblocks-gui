@@ -78,3 +78,4 @@ $project-title-inactive: var(--project-title-inactive);
 $project-title-hover: var(--project-title-hover);
 
 $link-color: var(--link-color);
+$ui-black-transparent-10: hsla(0, 0%, 0%, 0.10);
